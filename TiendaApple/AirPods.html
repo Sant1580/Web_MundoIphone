@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirPods</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="banner" id = "airpods">
+        <div class="navbar">
+            <img src="./Imagen/Logo.png" class="logo">
+
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul id="navlist">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Iphone.html">Iphones</a></li>
+                <li><a href="./Mac.html">Mac</a></li>
+                <li><a href="./AppleW.html">Apple Watch</a></li>
+                <li><a href="./AirPods.html">AirPods</a></li>
+                <li><a href="./Ipad.html">Ipad</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1>ELIGE TU ESTILO DE IPHONE</h1>
+            <p>Descubre la potencia y elegancia del nuevo iPhone. <br> No dejes que nadie te desconcentre, solo escucha tu musica y sigue tu vida.</p>
+            
+        </div>
+    </div>
+
+    <section class="seccion-productos">
+    <h2 class="titulo-seccion">Sonido Increíble</h2>
+    <div class="contenedor-productos">
+        <div class="tarjeta-producto">
+            <img src="./ImagenProduct/airpods-3.png" alt="AirPods 3">
+            <h3>AirPods (3ra gen)</h3>
+            <p class="descripcion">Audio espacial personalizado.</p>
+            <p class="precio">$850.000</p>
+            <button class="btn-comprar" onclick="openWhatsApp('AirPods 3')">Comprar ahora</button>
+        </div>
+        <div class="tarjeta-producto">
+            <img src="./ImagenProduct/airpods-pro.png" alt="AirPods Pro 2">
+            <h3>AirPods Pro (2da gen)</h3>
+            <p class="descripcion">Cancelación de ruido activa mejorada.</p>
+            <p class="precio">$1.150.000</p>
+            <button class="btn-comprar" onclick="openWhatsApp('AirPods Pro 2')">Comprar ahora</button>
+        </div>
+        <div class="tarjeta-producto">
+            <img src="./ImagenProduct/airpods-max.png" alt="AirPods Max">
+            <h3>AirPods Max</h3>
+            <p class="descripcion">Audio de alta fidelidad y diseño premium.</p>
+            <p class="precio">$2.600.000</p>
+            <button class="btn-comprar" onclick="openWhatsApp('AirPods Max')">Comprar ahora</button>
+        </div>
+    </div>
+</section>
+
+    <footer class="footer-negro">
+        <div class="footer-contenedor">
+            <div class="footer-columna">
+                <h4>Productos</h4>
+                <ul>
+                    <li><a href="./Iphone.html">iPhone</a></li>
+                    <li><a href="./Mac.html">Mac</a></li>
+                    <li><a href="./Ipad.html">iPad</a></li>
+                    <li><a href="./AppleW.html">Apple Watch</a></li>
+                    <li><a href="./AirPods.html">AirPods</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#sobre-nosotros">Sobre Mundo iPhone</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#soporte">Soporte Técnico</a></li>
+                    <li><a href="#ubicacion">Tienda en Bogotá</a></li>
+                </ul>
+            </div>
+        <div class="footer-columna">
+            <h4>Síguenos</h4>
+            <div class="botones-footer-vertical">
+                <button onclick="openWhatsApp()" class="link-footer">WhatsApp</button>
+                <button onclick="openInstagram()" class="link-footer">Instagram</button>
+                <button onclick="openFacebook()" class="link-footer">Facebook</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Mundo iPhone Colombia. Todos los derechos reservados.</p>
+    </div>
+</footer>
+            <div class="contenedor-flotante">
+    <button onclick="openWhatsApp()" class="btn-red btn-whatsapp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </button>
+    <button onclick="openInstagram()" class="btn-red btn-instagram">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+    </button>
+    <button onclick="openFacebook()" class="btn-red btn-facebook">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" alt="Facebook">
+    </button>
+            </div>
+        </div>
+    </div>
+        <script src="script.js"></script>
+
+</body>
+</html>

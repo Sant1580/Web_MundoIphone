@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mac</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class= "banner" id = "mac">
+        <div class="navbar">
+            <img src="./imagen/Logo.png" class="logo">
+
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul id="nav-list">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./Iphone.html">Iphones</a></li>
+                <li><a href="./Mac.html">Mac</a></li>
+                <li><a href="./AppleW.html">Apple Watch</a></li>
+                <li><a href="./AirPods.html">AirPods</a></li>
+                <li><a href="./Ipad.html">Ipad</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h1>ELIGE TU ESTILO DE IPHONE</h1>
+            <p>Descubre la potencia y elegancia de los nuevos Macs. <br> Puedes ser lo que te propongas, con este nuevo modelo puedes soñar en gande</p>
+            
+        </div>
+    </div>
+
+    <section class="seccion-productos">
+    <h2 class="titulo-seccion">Laptops y Escritorio</h2>
+    <div class="contenedor-productos">
+        <div class="tarjeta-producto">
+            <img src="./ImagenProduct/macbook-air.jpeg" alt="MacBook Air">
+            <h3>MacBook Air M2</h3>
+            <p class="descripcion">Ultra delgada, chip M2, 13.6 pulgadas.</p>
+            <p class="precio">$4.800.000</p>
+            <button class="btn-comprar" onclick="openWhatsApp('MacBook Air M2')">Comprar ahora</button>
+        </div>
+        <div class="tarjeta-producto">
+            <img src="./ImagenProduct/macbook-pro.png" alt="MacBook Pro">
+            <h3>MacBook Pro M3</h3>
+            <p class="descripcion">Potencia pura para profesionales.</p>
+            <p class="precio">$7.500.000</p>
+            <button class="btn-comprar" onclick="openWhatsApp('MacBook Pro M3')">Comprar ahora</button>
+        </div>
+        <div class="tarjeta-producto">
+            <img src="./ImagenProduct/Imac24.png" alt="iMac">
+            <h3>iMac 24"</h3>
+            <p class="descripcion">Todo en uno con chip M3 y colores vibrantes.</p>
+            <p class="precio">$6.200.000</p>
+            <button class="btn-comprar" onclick="openWhatsApp('iMac 24')">Comprar ahora</button>
+        </div>
+    </div>
+</section>
+
+    <footer class="footer-negro">
+        <div class="footer-contenedor">
+            <div class="footer-columna">
+                <h4>Productos</h4>
+                <ul>
+                    <li><a href="./Iphone.html">iPhone</a></li>
+                    <li><a href="./Mac.html">Mac</a></li>
+                    <li><a href="./Ipad.html">iPad</a></li>
+                    <li><a href="./AppleW.html">Apple Watch</a></li>
+                    <li><a href="./AirPods.html">AirPods</a></li>
+                </ul>
+            </div>
+
+        <div class="footer-columna">
+            <h4>Información</h4>
+            <ul>
+                <li><a href="#sobre-nosotros">Sobre Mundo iPhone</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#soporte">Soporte Técnico</a></li>
+                <li><a href="#ubicacion">Tienda en Bogotá</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna 3: Contacto Rápido -->
+        <div class="footer-columna">
+            <h4>Síguenos</h4>
+            <div class="botones-footer-vertical">
+                <button onclick="openWhatsApp()" class="link-footer">WhatsApp</button>
+                <button onclick="openInstagram()" class="link-footer">Instagram</button>
+                <button onclick="openFacebook()" class="link-footer">Facebook</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 Mundo iPhone Colombia. Todos los derechos reservados.</p>
+    </div>
+</footer>
+                <div class="contenedor-flotante">
+    <button onclick="openWhatsApp()" class="btn-red btn-whatsapp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </button>
+    <button onclick="openInstagram()" class="btn-red btn-instagram">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+    </button>
+    <button onclick="openFacebook()" class="btn-red btn-facebook">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" alt="Facebook">
+    </button>
+            </div>
+        </div>
+    </div>
+        <script src="script.js"></script>
+</body>
+</html>

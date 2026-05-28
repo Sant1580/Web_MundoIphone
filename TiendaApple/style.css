@@ -1,0 +1,365 @@
+/* --- ESTILOS BASE Y RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Importante para responsive */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- BANNERS --- */
+.banner {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* IDs de fondo para cada página */
+#inicio { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(./Imagen/Imagenportada.jpg); }
+#mac { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(./imagen/Imac.png); }
+#watch { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(./imagen/Iwatch.png); }
+#iphone { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(./imagen/Iphone.png); }
+#ipad { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(./imagen/Ipad.png); }
+#airpods { background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(./imagen/Iairpods.png); }
+
+/* --- NAVEGACIÓN --- */
+.navbar {
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 1000;
+}
+
+.logo {
+    width: 180px;
+    cursor: pointer;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin: 0 20px;
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Línea animada bajo el menú */
+.navbar ul li::after {
+    content: '';
+    height: 3px;
+    width: 0;
+    background: #009688;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+
+.navbar ul li:hover::after {
+    width: 100%;
+}
+
+/* Botón Hamburguesa (Oculto en PC) */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    transition: 0.4s;
+}
+
+/* --- CONTENIDO CENTRAL --- */
+.content {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #fff;
+}
+
+.content h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    max-width: 600px;
+    margin: 20px auto;
+    font-weight: 300;
+    line-height: 25px;
+}
+
+/* --- BOTONES PRINCIPALES --- */
+button {
+    width: 200px;
+    padding: 15px 0;
+    margin: 20px 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 2px solid #009688;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: 0.5s;
+}
+
+button span {
+    background: #009688;
+    height: 100%;
+    width: 0;
+    border-radius: 25px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+button:hover span { width: 100%; }
+button:hover { border: 2px solid transparent; }
+
+/* --- FOOTER NEGRO --- */
+.footer-negro {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 60px 20px 20px 20px;
+}
+
+.footer-contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-columna {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-columna h4 {
+    color: #f5f5f7;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.footer-columna ul {
+    list-style: none;
+}
+
+.footer-columna li {
+    margin-bottom: 12px;
+}
+
+.footer-columna a, .link-footer {
+    color: #a1a1a6;
+    text-decoration: none;
+    font-size: 13px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-columna a:hover, .link-footer:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 40px;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    color: #6e6e73;
+    font-size: 12px;
+}
+
+/* --- BOTONES FLOTANTES --- */
+.contenedor-flotante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 9999;
+}
+
+.btn-red {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: #fff;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.btn-red img { width: 35px; }
+
+.btn-red:hover { transform: scale(1.1); }
+.btn-whatsapp:hover { background-color: #25D366; }
+.btn-instagram:hover { background-color: #E4405F; }
+.btn-facebook:hover { background-color: #1877F2; }
+
+/* --- MEDIA QUERIES (RESPONSIVE) --- */
+
+@media (max-width: 768px) {
+    /* Menú Hamburguesa */
+    .menu-toggle { display: flex; }
+
+    .navbar ul {
+        display: none; /* Se oculta el menú horizontal */
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.95);
+        padding: 30px 0;
+    }
+
+    .navbar ul.active { display: flex; }
+
+    .navbar ul li {
+        margin: 15px 0;
+        text-align: center;
+    }
+
+    .content h1 { font-size: 35px; }
+    .content p { width: 90%; font-size: 14px; }
+    
+    button { width: 85%; margin: 10px auto; display: block; }
+
+    /* Footer en móviles */
+    .footer-contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-columna { width: 100%; }
+}
+
+/* --- SECCIÓN DE PRODUCTOS --- */
+.seccion-productos {
+    padding: 80px 5%;
+    background-color: #f5f5f7; /* Color gris claro estilo Apple */
+    text-align: center;
+}
+
+.titulo-seccion {
+    font-size: 32px;
+    margin-bottom: 50px;
+    color: #1d1d1f;
+    font-weight: 600;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-producto {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.tarjeta-producto img {
+    width: 100%;           
+    height: 200px;          
+    object-fit: contain;    
+    background-color: transparent; 
+    margin: 0 auto 15px auto; 
+    transition: transform 0.3s ease; 
+
+}
+.tarjeta-producto:hover img {
+    transform: scale(1.05);
+}
+
+.tarjeta-producto h3 {
+    font-size: 20px;
+    color: #1d1d1f;
+    margin-bottom: 10px;
+}
+
+.tarjeta-producto .descripcion {
+    font-size: 14px;
+    color: #86868b;
+    margin-bottom: 15px;
+}
+
+.tarjeta-producto .precio {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.btn-comprar {
+    width: 100%;
+    background-color: #0071e3; /* Azul Apple */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-comprar:hover {
+    background-color: #0077ed;
+}
+
+/* Ajuste para móviles */
+@media (max-width: 768px) {
+    .seccion-productos {
+        padding: 40px 20px;
+    }
+    
+    .titulo-seccion {
+        font-size: 26px;
+    }
+}
